@@ -49,7 +49,7 @@ Design_Architecture-1/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/dharuns333/Cloud-Computing-Task-01.git
 ```
 
 **2. Open the project folder**
