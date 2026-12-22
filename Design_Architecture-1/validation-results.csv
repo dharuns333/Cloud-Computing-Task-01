@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept 24 records and preserve schema/values,Accepted 24 records; 0 missing values,PASS,working_output.csv
+T02,Missing or empty input,Reject empty input,Input is empty or missing,PASS,validation log
+T03,Constraint violation (requests=-1),Reject negative numeric values,requests must be non-negative,PASS,validation log

@@ -1,0 +1,29 @@
+TASK 1 - VALIDATION LOG
+Project: Demo Web Deployment (Simulated)
+Input: original_practice_data.csv (copied from supplied practice-data.csv)
+Records: 24
+Fields: component, environment, requests, storage_gb, unit_cost
+Missing cells: 0
+
+T01 Normal input
+Expected: Accept all 24 records; preserve the supplied schema and values.
+Observed: PASS - accepted 24 records; no missing values; output contains 24 records and the same 5 columns.
+Evidence: working_output.csv; validation-results.csv.
+
+T02 Empty input
+Expected: Reject empty input with a clear message.
+Observed: PASS - Input is empty or missing.
+Evidence: validation-results.csv.
+
+T03 Constraint violation
+Test input: one record copied from supplied data with requests changed to -1 (synthetic negative test).
+Expected: Reject negative numeric values.
+Observed: PASS - requests must be non-negative.
+Evidence: validation-results.csv.
+
+Documented constraints:
+- component is one of: compute, storage, network.
+- environment is one of: local, preview.
+- requests is a non-negative whole number.
+- storage_gb and unit_cost are non-negative numeric values.
+- All five fields are required and must not be blank.

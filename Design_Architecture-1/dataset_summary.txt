@@ -1,0 +1,9 @@
+Dataset summary
+Records: 24
+Fields: 5
+Missing cells: 0
+Component values: compute, network, storage
+Environment values: local, preview
+Requests range: 222 to 9897
+Storage GB range: 2 to 10
+Unit cost range: 20 to 34
