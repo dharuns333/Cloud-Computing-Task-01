@@ -1,6 +1,6 @@
 # ☁️ Cloud Computing Internship – Task 1
 
-## Design Architecture – Demo Web Deployment (Simulated)
+## Design Architecture – Demo Web Deployment 
 
 ### 📌 Project Overview
 This project focuses on designing a test architecture for a simulated demo web deployment as part of a Cloud Computing Internship.
